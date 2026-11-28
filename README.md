@@ -1,4 +1,7 @@
-Use Blender Python to build the 3D structure of Laie Hawaii Temple from the satalite photo by computer vision to detect the edge and color to place trees, plants, building, road, and parking lot. 
+<img width="2557" height="1522" alt="image" src="https://github.com/user-attachments/assets/e11daa57-1315-4590-850d-d1e6e691e9e0" />
+
+
+Used Blender Python to build the 3D structure of Laie Hawaii Temple from the satalite photo by computer vision to detect the edge and color to place trees, plants, building, road, and parking lot. 
 
 Added reusable modules for:
 - Curved, tapered palm trunks
