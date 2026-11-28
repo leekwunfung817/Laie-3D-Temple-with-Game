@@ -3,6 +3,9 @@
 
 Used Blender Python to build the 3D structure of Laie Hawaii Temple from the satalite photo by computer vision to detect the edge and color to place trees, plants, building, road, and parking lot. 
 
+<img width="1400" height="700" alt="Laie_Hawaii_Temple_v02_ground_preview" src="https://github.com/user-attachments/assets/e7a62f14-f068-4f2c-9468-48978f0f87a5" />
+
+
 Added reusable modules for:
 - Curved, tapered palm trunks
 - Drooping fronds with individual leaflets
@@ -11,6 +14,7 @@ Added reusable modules for:
 - Tiered fountains with central and arcing sprays
 The file contains 120 linked asset instances, so individual modules can be refined globally.
 
+<img width="1400" height="560" alt="Laie_Hawaii_Temple_v04_site_aerial" src="https://github.com/user-attachments/assets/4e7a692d-591a-4c34-b335-b27f5eb1b997" />
 
 Key corrections:
 - Removed the four incorrect spires
@@ -28,6 +32,9 @@ Added 132 detailed objects covering:
 - Curved temple-entry walks
 - Symmetrical entrance lawns and hedges
 - Parking-edge islands, stalls and lamps
+
+- <img width="1100" height="1100" alt="Laie_Hawaii_Temple_v06_roundabout_close" src="https://github.com/user-attachments/assets/c98ac077-2d75-4ce7-a6b3-89c064c6aef0" />
+
 
 Completed the first-person temple walking game.
 - Start: [start_game.bat](C:/Users/leekw/Documents/Codex/2026-11-25/use-x20/outputs/LaieTempleWalkGame/start_game.bat)
